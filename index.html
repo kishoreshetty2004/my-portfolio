@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Team Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+
+    <div class="circles">
+
+        <span></span>
+
+        <span></span>
+
+        <span></span>
+
+        <span></span>
+
+        <span></span>
+
+        <span></span>
+
+        <span></span>
+
+        <span></span>
+
+        <span></span>
+
+        <span></span>
+
+    </div>
+
+    <!-- Navigation -->
+
+    <nav>
+
+        <div class="logo">
+
+            <img src="WhatsApp Image 2026-07-15 at 7.10.48 PM.jpeg">
+
+            <h2>TEAM PORTFOLIO</h2>
+
+        </div>
+
+        <ul>
+
+            <li><a href="#">Home</a></li>
+
+            <li><a href="#team">Members</a></li>
+
+            <li><a href="#projects">Projects</a></li>
+
+            <li><a href="#contact">Contact</a></li>
+
+        </ul>
+
+        <button id="darkBtn">
+
+<i class="fa-solid fa-moon"></i>
+
+</button>
+
+    </nav>
+
+    <!-- Hero -->
+
+    <section class="hero">
+
+        <div class="left">
+
+            <h1>
+
+                Creative
+
+                <span>Team</span> Portfolio
+
+            </h1>
+
+            <p>
+
+                Designing modern websites with creativity, innovation and technology.
+
+            </p>
+
+            <button>
+
+Explore Team
+
+</button>
+
+        </div>
+
+
+    </section>
+
+    <!-- Team -->
+
+    <section id="team">
+
+        <h1 class="title">
+
+            Meet Our Team
+
+        </h1>
+
+        <div class="team-container">
+
+            <!-- Member 1 -->
+
+            <div class="card">
+
+                <img src="WhatsApp Image 2026-07-16 at 5.43.18 PM.jpeg">
+
+                <h2>KISHORE M</h2>
+
+                <p>Web Developer</p>
+
+                <button onclick="showProfile(0)">View Profile</button>
+
+            </div>
+
+            <!-- Member 2 -->
+
+            <div class="card">
+
+                <img src="WhatsApp Image 2026-07-16 at 5.49.58 PM.jpeg">
+
+                <h2>GREESHMA P</h2>
+
+                <p>UI Designer</p>
+
+                <button onclick="showProfile(1)">View Profile</button>
+
+            </div>
+
+            <!-- Member 3 -->
+
+            <div class="card">
+
+                <img src="WhatsApp Image 2026-07-16 at 5.50.10 PM.jpeg">
+
+                <h2>BHARGAVI R</h2>
+
+                <p>Python Developer</p>
+
+                <button onclick="showProfile(2)">View Profile</button>
+
+            </div>
+
+            <!-- Member 4 -->
+
+            <div class="card">
+
+                <img src="WhatsApp Image 2026-07-16 at 5.45.03 PM.jpeg">
+
+                <h2>MANOJ KUMAR</h2>
+
+                <p>Data Analyst</p>
+
+                <button onclick="showProfile(3)">View Profile</button>
+
+            </div>
+
+            <!-- Member 5 -->
+
+            <div class="card">
+
+                <img src="WhatsApp Image 2026-07-16 at 5.45.15 PM.jpeg">
+
+                <h2>HARISH</h2>
+
+                <p>Cloud Engineer</p>
+
+                <button onclick="showProfile(4)">View Profile</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Profile Popup -->
+
+    <div id="profileBox">
+
+        <div class="profile">
+
+            <span id="close">
+
+×
+
+</span>
+
+            <img id="photo">
+
+            <h1 id="name"></h1>
+
+            <h3 id="role"></h3>
+
+            <p id="about"></p>
+
+            <div class="skills">
+
+                <h2>Skills</h2>
+
+                <p id="skills"></p>
+
+            </div>
+
+            <div class="contact">
+
+                <h2>Contact</h2>
+
+                <p id="contactInfo"></p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Projects -->
+
+    <section id="projects">
+
+        <h1 class="title">
+
+            Latest Projects
+
+        </h1>
+
+        <div class="project-grid">
+
+            <div class="project">
+
+                <i class="fa-solid fa-code"></i>
+
+                <h2>Portfolio Website</h2>
+
+                <p>
+
+                    Responsive Portfolio
+
+                </p>
+
+            </div>
+
+            <div class="project">
+
+                <i class="fa-solid fa-mobile-screen"></i>
+
+                <h2>Mobile App</h2>
+
+                <p>
+
+                    Flutter Application
+
+                </p>
+
+            </div>
+
+            <div class="project">
+
+                <i class="fa-solid fa-chart-line"></i>
+
+                <h2>Dashboard</h2>
+
+                <p>
+
+                    Business Analytics
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+
+    <section id="contact">
+
+        <h1 class="title">
+
+            Contact Us
+
+        </h1>
+
+        <form>
+
+            <input type="text" placeholder="Your Name">
+
+            <input type="email" placeholder="Email">
+
+            <textarea placeholder="Message"></textarea>
+
+            <button>
+
+Send Message
+
+</button>
+
+        </form>
+
+    </section>
+
+    <footer>
+
+        <h2>
+
+            Made with ❤️ by Our Team
+
+        </h2>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

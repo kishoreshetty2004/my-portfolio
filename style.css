@@ -1,0 +1,849 @@
+/* ===========================================
+   GOOGLE FONT
+=========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(-45deg, #ff0080, #7928ca, #00c6ff, #00ffb3);
+    background-size: 400% 400%;
+    animation: gradientBG 12s ease infinite;
+    overflow-x: hidden;
+    color: white;
+}
+
+
+/* Animated Background */
+
+@keyframes gradientBG {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+
+/* Floating Circles */
+
+.circles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -1;
+}
+
+.circles span {
+    position: absolute;
+    display: block;
+    width: 25px;
+    height: 25px;
+    background: rgba(255, 255, 255, .15);
+    border-radius: 50%;
+    animation: float 18s linear infinite;
+    bottom: -150px;
+}
+
+.circles span:nth-child(1) {
+    left: 5%;
+    width: 40px;
+    height: 40px;
+    animation-delay: 0s;
+}
+
+.circles span:nth-child(2) {
+    left: 20%;
+    animation-delay: 2s;
+    width: 60px;
+    height: 60px;
+}
+
+.circles span:nth-child(3) {
+    left: 35%;
+    width: 30px;
+    height: 30px;
+    animation-delay: 4s;
+}
+
+.circles span:nth-child(4) {
+    left: 50%;
+    width: 80px;
+    height: 80px;
+    animation-delay: 1s;
+}
+
+.circles span:nth-child(5) {
+    left: 65%;
+    width: 50px;
+    height: 50px;
+    animation-delay: 5s;
+}
+
+.circles span:nth-child(6) {
+    left: 80%;
+    width: 70px;
+    height: 70px;
+    animation-delay: 3s;
+}
+
+.circles span:nth-child(7) {
+    left: 90%;
+    width: 40px;
+    height: 40px;
+    animation-delay: 6s;
+}
+
+.circles span:nth-child(8) {
+    left: 45%;
+    width: 90px;
+    height: 90px;
+    animation-delay: 8s;
+}
+
+.circles span:nth-child(9) {
+    left: 70%;
+    width: 35px;
+    height: 35px;
+    animation-delay: 10s;
+}
+
+.circles span:nth-child(10) {
+    left: 15%;
+    width: 55px;
+    height: 55px;
+    animation-delay: 12s;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-1200px) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+
+/* NAVIGATION */
+
+nav {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+    background: rgba(255, 255, 255, .15);
+    backdrop-filter: blur(18px);
+    border-radius: 50px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .25);
+    z-index: 999;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+.logo h2 {
+    font-size: 26px;
+    color: white;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    color: white;
+    transition: .4s;
+}
+
+nav ul li a:hover {
+    color: #ffe600;
+}
+
+#darkBtn {
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #6a11cb;
+    font-size: 20px;
+    cursor: pointer;
+    transition: .4s;
+}
+
+#darkBtn:hover {
+    transform: rotate(180deg);
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 120px 80px;
+}
+
+.left {
+    width: 50%;
+}
+
+.left h1 {
+    font-size: 70px;
+    line-height: 90px;
+    font-weight: 700;
+}
+
+.left span {
+    color: #ffe600;
+    text-shadow: 0 0 25px gold;
+}
+
+.left p {
+    font-size: 22px;
+    margin: 30px 0;
+    line-height: 38px;
+}
+
+.left button {
+    padding: 18px 45px;
+    font-size: 18px;
+    border: none;
+    border-radius: 40px;
+    background: linear-gradient(45deg, #ff0080, #7928ca);
+    color: white;
+    cursor: pointer;
+    transition: .5s;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .3);
+}
+
+.left button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px hotpink;
+}
+
+.right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.right img {
+    width: 420px;
+    animation: rotateLogo 12s linear infinite;
+    filter: drop-shadow(0 0 30px cyan);
+}
+
+@keyframes rotateLogo {
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* SECTION TITLE */
+
+.title {
+    text-align: center;
+    font-size: 50px;
+    margin: 70px 0;
+    text-shadow: 0 0 20px cyan;
+}
+
+
+/* TEAM SECTION */
+
+.team-container {
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 35px;
+    padding-bottom: 80px;
+}
+
+.card {
+    background: rgba(255, 255, 255, .15);
+    backdrop-filter: blur(20px);
+    border-radius: 25px;
+    padding: 25px;
+    text-align: center;
+    transition: .5s;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .25);
+}
+
+.card:hover {
+    transform: translateY(-15px) scale(1.05);
+    box-shadow: 0 0 35px cyan;
+}
+
+.card img {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    border: 6px solid white;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.card h2 {
+    margin: 10px 0;
+    font-size: 28px;
+}
+
+.card p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.card button {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(45deg, #ff0080, #7928ca);
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: .4s;
+}
+
+.card button:hover {
+    background: linear-gradient(45deg, #00c6ff, #00ffb3);
+    color: black;
+}
+
+
+/* ===========================================
+   PROFILE POPUP
+=========================================== */
+
+#profileBox {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, .85);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    animation: fadeIn .5s;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.profile {
+    width: 85%;
+    max-width: 850px;
+    background: rgba(255, 255, 255, .12);
+    backdrop-filter: blur(25px);
+    border-radius: 25px;
+    padding: 40px;
+    color: white;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 0 50px rgba(255, 255, 255, .25);
+    animation: popup .6s ease;
+}
+
+@keyframes popup {
+    0% {
+        transform: scale(.6);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+#close {
+    position: absolute;
+    right: 30px;
+    top: 20px;
+    font-size: 40px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+#close:hover {
+    transform: rotate(180deg);
+    color: #ffea00;
+}
+
+.profile img {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border: 8px solid white;
+    object-fit: cover;
+    margin-bottom: 20px;
+    box-shadow: 0 0 40px cyan;
+}
+
+.profile h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.profile h3 {
+    font-size: 28px;
+    color: #ffe600;
+    margin-bottom: 20px;
+}
+
+.profile p {
+    font-size: 18px;
+    line-height: 32px;
+}
+
+.skills {
+    margin-top: 35px;
+    padding: 20px;
+    background: rgba(255, 255, 255, .08);
+    border-radius: 20px;
+}
+
+.contact {
+    margin-top: 30px;
+    padding: 20px;
+    background: rgba(255, 255, 255, .08);
+    border-radius: 20px;
+}
+
+
+/* ===========================================
+   PROJECTS
+=========================================== */
+
+#projects {
+    padding: 80px;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 35px;
+}
+
+.project {
+    padding: 35px;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, .12);
+    backdrop-filter: blur(15px);
+    text-align: center;
+    transition: .5s;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, .25);
+}
+
+.project:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 0 40px cyan;
+}
+
+.project i {
+    font-size: 70px;
+    margin-bottom: 20px;
+    color: #ffe600;
+}
+
+.project h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.project p {
+    font-size: 18px;
+    line-height: 30px;
+}
+
+
+/* ===========================================
+   CONTACT
+=========================================== */
+
+#contact {
+    padding: 80px;
+}
+
+form {
+    width: 80%;
+    max-width: 750px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+form input {
+    padding: 18px;
+    font-size: 18px;
+    border: none;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, .2);
+    color: white;
+    outline: none;
+}
+
+form input::placeholder {
+    color: white;
+}
+
+textarea {
+    height: 180px;
+    padding: 20px;
+    font-size: 18px;
+    border: none;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, .2);
+    color: white;
+    outline: none;
+    resize: none;
+}
+
+textarea::placeholder {
+    color: white;
+}
+
+form button {
+    padding: 18px;
+    font-size: 20px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(45deg, #ff0080, #7928ca);
+    color: white;
+    cursor: pointer;
+    transition: .4s;
+}
+
+form button:hover {
+    background: linear-gradient(45deg, #00c6ff, #00ffb3);
+    color: black;
+    transform: scale(1.05);
+}
+
+
+/* ===========================================
+   FOOTER
+=========================================== */
+
+footer {
+    margin-top: 60px;
+    padding: 35px;
+    text-align: center;
+    background: rgba(255, 255, 255, .12);
+    backdrop-filter: blur(20px);
+    font-size: 20px;
+}
+
+footer h2 {
+    font-weight: 500;
+}
+
+
+/* ===========================================
+   SCROLLBAR
+=========================================== */
+
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: #111;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(#ff0080, #7928ca, #00c6ff);
+    border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #ffffff;
+}
+
+
+/* ===========================================
+   PREMIUM ANIMATIONS
+=========================================== */
+
+.card,
+.project,
+.profile,
+form,
+nav {
+    transition: all .5s ease;
+}
+
+
+/* Glow Animation */
+
+@keyframes glow {
+    0% {
+        box-shadow: 0 0 10px #00ffff;
+    }
+    50% {
+        box-shadow: 0 0 35px #ff00ff;
+    }
+    100% {
+        box-shadow: 0 0 10px #00ffff;
+    }
+}
+
+.card:hover {
+    animation: glow 2s infinite;
+}
+
+.project:hover {
+    animation: glow 2s infinite;
+}
+
+
+/* Floating Animation */
+
+@keyframes floating {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+.card img {
+    animation: floating 4s ease-in-out infinite;
+}
+
+
+/* Button Shine Effect */
+
+.left button,
+.card button,
+form button {
+    position: relative;
+    overflow: hidden;
+}
+
+.left button::before,
+.card button::before,
+form button::before {
+    content: "";
+    position: absolute;
+    left: -120%;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, .35);
+    transform: skewX(-30deg);
+    transition: .8s;
+}
+
+.left button:hover::before,
+.card button:hover::before,
+form button:hover::before {
+    left: 130%;
+}
+
+
+/* Glass Border */
+
+.card,
+.project,
+.profile,
+nav {
+    border: 1px solid rgba(255, 255, 255, .25);
+}
+
+
+/* Hero Image Glow */
+
+.right img {
+    animation: rotateLogo 12s linear infinite, glowLogo 3s ease-in-out infinite;
+}
+
+@keyframes glowLogo {
+    0% {
+        filter: drop-shadow(0 0 10px cyan);
+    }
+    50% {
+        filter: drop-shadow(0 0 35px deeppink);
+    }
+    100% {
+        filter: drop-shadow(0 0 10px cyan);
+    }
+}
+
+
+/* Form Focus */
+
+input:focus,
+textarea:focus {
+    border: 2px solid cyan;
+    box-shadow: 0 0 20px cyan;
+}
+
+
+/* Footer Icons */
+
+footer i {
+    margin: 0 12px;
+    font-size: 24px;
+    cursor: pointer;
+    transition: .4s;
+}
+
+footer i:hover {
+    color: #ffe600;
+    transform: translateY(-8px);
+}
+
+
+/* ===========================================
+   MOBILE RESPONSIVE
+=========================================== */
+
+@media(max-width:1100px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 160px;
+    }
+    .left {
+        width: 100%;
+    }
+    .right {
+        margin-top: 40px;
+    }
+    .right img {
+        width: 320px;
+    }
+}
+
+@media(max-width:900px) {
+    nav {
+        padding: 15px 25px;
+    }
+    nav ul {
+        display: none;
+    }
+    .hero h1 {
+        font-size: 55px;
+        line-height: 70px;
+    }
+    .title {
+        font-size: 40px;
+    }
+    .profile {
+        width: 92%;
+        padding: 25px;
+    }
+    .profile img {
+        width: 170px;
+        height: 170px;
+    }
+}
+
+@media(max-width:700px) {
+    .hero {
+        padding: 140px 25px;
+    }
+    .hero h1 {
+        font-size: 42px;
+        line-height: 58px;
+    }
+    .hero p {
+        font-size: 18px;
+    }
+    .team-container {
+        grid-template-columns: 1fr;
+    }
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+    form {
+        width: 95%;
+    }
+    .logo h2 {
+        font-size: 18px;
+    }
+    .logo img {
+        width: 45px;
+        height: 45px;
+    }
+}
+
+@media(max-width:500px) {
+    .hero h1 {
+        font-size: 34px;
+        line-height: 48px;
+    }
+    .left button {
+        width: 100%;
+    }
+    .card img {
+        width: 130px;
+        height: 130px;
+    }
+    .project {
+        padding: 25px;
+    }
+    .profile h1 {
+        font-size: 30px;
+    }
+    .profile h3 {
+        font-size: 22px;
+    }
+    .profile p {
+        font-size: 16px;
+    }
+}
+
+
+/* END OF STYLE SHEET */
